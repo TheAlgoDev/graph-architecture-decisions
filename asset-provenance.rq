@@ -1,0 +1,5 @@
+PREFIX ex: <https://example.org/evidence/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?record WHERE {
+  ?asset ex:assetId "A-100" ; prov:wasDerivedFrom ?record .
+} ORDER BY ?record

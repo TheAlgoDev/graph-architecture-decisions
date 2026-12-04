@@ -1,0 +1,14 @@
+{
+  "accepted.json": "464ec34b48c2d9d75dc2b2da3ff13bbcde772a78b0dedc5fe531d5d98a476f20",
+  "asset-provenance.rq": "a07c7595ce6eccb0bc4ff672797e32c630d0f1f1fc8271def353e1986df1a456",
+  "asset-provenance.sql": "8e11ab102b7238cf2a4255d6a1634a0d4b75a32de544eaf107a32c041565208a",
+  "decisions.json": "7c455b432ca6dab0e0c0e975c499faaa368463854e7fe6843a12da31ff3681ac",
+  "expected/comparison.json": "96cc4d31314f4175b8ac60b89e1ae82417c12a03b34218a4960df8b80979cf39",
+  "LICENSE.txt": "f6a892258121d048ee7474f668351590d5b7cf2b9c87be30fdf94bcf111c715e",
+  "mapped.ttl": "3e9a1778ee5f1f5dca79539f3230ef5ceb4679cf97c2797064f4212c25be36a5",
+  "operational-assets.rq": "c45f0dd7d22b43656ffcacb62c79e50364fe107ed854d7d87488b09eabdbb964",
+  "operational-assets.sql": "50e99ab873f411f2bbfa1bb45f14458cb2a2671019967c4dad3cce4cb112f62c",
+  "README.txt": "4f747254bd0f11cf5813bd6c19a611a58ea0c01706e9c290549db8a228eecc5f",
+  "reproduce.py": "a3be8dc3055c8e89a7525c2fafc6e0ca3e849746ddf08be4e9cbc64d10f2d4a5",
+  "requirements.txt": "bcbf363e97fbbc6f45babde54e6d7f98cf837c6b7f89e571cee3c3025784feee"
+}

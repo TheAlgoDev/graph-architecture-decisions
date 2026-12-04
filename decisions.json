@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ADR-001",
+    "status": "illustrative recommendation",
+    "context": "Fixed asset register, two known query patterns, existing SQL operations skills.",
+    "decision": "Retain SQL as the default for this bounded scenario.",
+    "evidence": "The supplied SQL and SPARQL queries return the same expected answers on the fixture.",
+    "tradeoffs": [
+      "SQL can retain record provenance using a source-record table.",
+      "RDF offers explicit shared identifiers and vocabulary, but introduces modeling and operational responsibilities."
+    ],
+    "revisit_when": [
+      "Relationship types and participating sources evolve frequently.",
+      "Partners require RDF exchange or shared semantic models."
+    ],
+    "not_measured": [
+      "latency",
+      "throughput",
+      "total cost",
+      "production maintainability"
+    ]
+  },
+  {
+    "id": "ADR-002",
+    "status": "proposal requiring evaluation",
+    "context": "Partners need shared identifiers, exchangeable semantics and cross-source lineage.",
+    "decision": "Evaluate RDF as a semantic layer alongside source systems before choosing a production graph store.",
+    "evidence": "The fixture preserves two source-record links for A-100 and queries them with SPARQL; SQL preserves the same links.",
+    "tradeoffs": [
+      "Identity resolution and mapping governance remain necessary.",
+      "Provenance assertions need trustworthy ingestion; RDF alone does not authenticate a source."
+    ],
+    "revisit_when": [
+      "A representative workload fails agreed correctness or operating requirements.",
+      "The integration can be maintained more simply with existing database views."
+    ],
+    "not_measured": [
+      "business return",
+      "storage scale",
+      "authorization enforcement",
+      "graph versus vector retrieval quality"
+    ]
+  }
+]

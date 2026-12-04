@@ -1,0 +1,19 @@
+{
+  "query_patterns": 2,
+  "patterns_with_equal_expected_answers": 2,
+  "operational_assets": [
+    [
+      "A-100",
+      "north"
+    ],
+    [
+      "A-300",
+      "south"
+    ]
+  ],
+  "A-100_source_records": [
+    "erp/E1",
+    "maintenance/M1"
+  ],
+  "performance_comparison": "not measured"
+}
