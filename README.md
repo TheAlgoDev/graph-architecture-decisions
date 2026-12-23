@@ -26,3 +26,7 @@ Results are written to `actual/` and checked against `expected/`. The run exits 
 All data is invented for teaching. Scope, limits and provenance are in [README.txt](README.txt). MIT licensed; see [LICENSE.txt](LICENSE.txt).
 
 Made by [Thompson Axiomata](https://thompsonaxiomata.com/).
+
+## Verify saved results
+
+After running `python reproduce.py`, run `python -m unittest -v` from the repository root. The tests compare the complete comparison report, including the source records for A-100 against [the expected outputs](expected/). The comparison covers two query patterns. It measures answer agreement only.
